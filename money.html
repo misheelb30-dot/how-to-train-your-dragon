@@ -1,0 +1,187 @@
+<html>
+<head>
+    <title>компани ба орлого</title>
+    <meta charset="UTF-8">
+   <style>
+        body {
+    background-color: #dcebf0;
+    
+}
+
+.container{
+    width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 380px 500px 500px 500px;
+    grid-template-rows: 70px 220px 180px 60px;
+    grid-template-areas: "nav header header header" "sidebar hero hero hero" "sidebar card1 card2 card3" "footer footer footer footer";
+    gap: 10px;
+}
+
+.nav{
+    grid-area: nav;
+    background-color: #102d46;
+    color: white;
+    border: 2px solid #64b5c5;
+    text-align: center;
+}
+
+.header{
+    grid-area: header;
+    background-color: #b8e1e8;
+    border: 2px solid #64b5c5;
+    text-align: center;
+}
+
+.sidebar{
+    grid-area: sidebar;
+    background-color: #a8d5df;
+    border: 2px solid #64b5c5;
+    text-align: center;
+}
+
+.hero{
+    grid-area: hero;
+    background-color: #173e59;
+    color: white;
+    border: 2px solid #64b5c5;
+    text-align: center;
+}
+
+.card1{
+    grid-area: card1;
+}
+
+.card2{
+    grid-area: card2;
+}
+
+.card3{
+    grid-area: card3;
+}
+
+.card{
+    background-color: white;
+    border: 2px solid #a8d5df;
+    text-align: center;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: #102d46;
+    color: white;
+    border: 2px solid #64b5c5;
+    text-align: center;
+}
+
+h1{
+    font-size: 25px;
+}
+
+h2{
+    font-size: 20px;
+}
+
+p{
+    font-size: 13px;
+}
+
+img{
+    width: 1000px;
+    height: 140px;
+}
+a{
+    text-decoration: none;
+    color: azure;
+}
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="nav">
+        <a href="index.html">Home</a><br>
+        <a href="characters.html">Characters</a><br>
+        <a href="fun fact.html">Fun Facts</a><br>
+        <a href="money.html">Studio</a>
+    </div>
+
+    <div class="header">
+        <h1>DREAMWORKS ANIMATION</h1>
+    </div>
+
+    <div class="hero">
+        <h2>DreamWorks Animation гэж юу вэ?</h2>
+        <p>
+DreamWorks Animation нь хүүхэлдэйн кино, телевизийн цуврал болон гэр бүлийн үзвэрийн бүтээлүүд үйлдвэрлэдэг Америкийн анимэйшн студи юм. Тус студи нь олон улсад алдартай хүүхэлдэйн кинонуудыг бүтээснээрээ танигдсан.
+DreamWorks Animation-ийн бүтээлүүдэд Shrek, Kung Fu Panda, Madagascar, The Croods болон How to Train Your Dragon зэрэг кино багтдаг. How to Train Your Dragon нь тус студийн хамгийн амжилттай бүтээлүүдийн нэг бөгөөд үзэгчдэд зөвхөн хөгжилтэй адал явдал төдийгүй сэтгэл хөдөлгөм түүхийг хүргэсэн.</p>
+    </div>
+
+    <div class="sidebar">
+        <h1>Киноны санхүүгийн үзүүлэлт</h1>
+        <ul>
+    <li>
+        <b>Үйлдвэрлэлийн төсөв:</b>
+        Кино бүтээхэд ойролцоогоор 165 сая ам.доллар зарцуулсан.
+    </li>
+
+    <li>
+        <b>Дэлхийн нийт орлого:</b>
+        Кино дэлхийн кино театруудаас ойролцоогоор 494.9 сая ам.долларын орлого олсон.
+    </li>
+
+    <li>
+        <b>АНУ болон Канадын орлого:</b>
+        Ойролцоогоор 217.6 сая ам.доллар.
+    </li>
+
+    <li>
+        <b>Олон улсын орлого:</b>
+        АНУ, Канадаас бусад орнуудаас ойролцоогоор 277.3 сая ам.доллар олсон.
+    </li>
+
+    <li>
+        <b>Төсөв ба орлогын харьцаа:</b>
+        Дэлхийн нийт орлого нь үйлдвэрлэлийн төсвөөс ойролцоогоор 3 дахин их байв.
+    </li>
+
+    <li>
+        <b>Ашигтай эсвэл алдагдалтай байсан уу?</b>
+        Кино дэлхий даяар амжилттай борлуулалт хийсэн. Гэхдээ нийт орлогоос шууд цэвэр ашгийг тооцох боломжгүй.
+    </li>
+        </ul>
+    </div>
+
+    <div class="card card1">
+        <h2>Box Office Success</h2>
+        <p>Эхний кино дэлхий даяар
+494.9 сая ам.долларын
+орлого олсон</p>
+    </div>
+
+    <div class="card card2">
+        <h2>Successful Sequel</h2>
+<p>2014 онд гарсан хоёрдугаар
+анги нь 621.5 сая ам.долларын
+орлого олсон.</p>
+    </div>
+
+    <div class="card card3">
+        <h2>A Successful Franchise</h2>
+<p>2010-2019 оны хооронд
+гурван анимейшн кино гарч,
+амжилттай цуврал болсон.</p>
+    </div>
+
+    <div class="footer">
+        <p>Гүйцэтгэсэн сурагч: Б.Мишээл
+        </p><br>
+        <p>2026 оны 12 сарын 12</p><br>
+    </div>
+
+</div>
+
+</body>
+</html>
